@@ -1,5 +1,5 @@
 # About Me:
-🔭 I'm currently working on **end-to-end data science projects: demand and revenue forecasting, recommendation systems and churn modelling, from feature engineering to model validation and business impact**<br><br>🌱 I'm currently learning **applied AI engineering: LLM agents with tool use, retrieval-augmented generation (RAG), and how to evaluate LLM outputs reliably and how it creates real Business Impact**
+🔭 I'm currently working on end-to-end data science projects: demand and revenue forecasting, recommendation systems and churn modelling, from feature engineering to model validation and business impact<br><br>🌱 I'm currently learning AI engineering: LLM agents with tool use, retrieval-augmented generation (RAG), and how to evaluate LLM outputs reliably and how it creates real Business Impact
 
 
 # Tech Stack:
